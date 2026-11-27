@@ -124,7 +124,7 @@ Mac 下载入口每次先查询远端最新提交，完成标记与本地分支 
 ## 四、<span id="repository-layout">实际目录结构</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
 ```text
-⚙️VScodeConfigs/
+【MacOS】⚙️VScodeConfigs/
 ├── README.md / .gitignore / .gitmodules / icon.png
 ├── 【MacOS】⏬下载配置当前Git子模块（可向下同步递归）.command/
 │   ├── 【MacOS】⏬下载配置当前Git子模块（可向下同步递归）.command
