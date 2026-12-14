@@ -229,6 +229,8 @@ url = https://github.com/JobsKits/VScodeConfigByFlutter.git
 
 ## <span id="jobs-toc-heading-5" data-jobs-toc="v2">四、运行方式 <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a></span><!-- jobs-toc:heading-end -->
 
+用途确定后的风险确认可按 `←` 返回“只拉取／维护子模块”选择。
+
 ### 4.1、<span id="download-double-click">双击运行</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
 在 Finder 中打开当前目录并双击 `【MacOS】⏬下载配置当前Git子模块（可向下同步递归）.command`。阅读终端自述后按回车继续，按 `Ctrl+C` 取消。
