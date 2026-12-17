@@ -1,5 +1,7 @@
 # `VScodeConfigs`
 
+![Editor VS Code](https://img.shields.io/badge/editor-VS%20Code-0369a1)
+
 ![Jobs出品，必属精品](https://picsum.photos/1500/400)
 
 <!-- jobs-toc:start -->
