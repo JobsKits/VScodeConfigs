@@ -1,1 +1,2 @@
+# 本 VS Code 配置仓库在各级目录排除名为 .command.local 的本机专用配置。
 .command.local
