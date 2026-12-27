@@ -27,7 +27,9 @@
 
 ## <span id="jobs-toc-heading-1" data-jobs-toc="v2">🔥 <font id=前言>前言</font></span><!-- jobs-toc:heading-end -->
 
-> 当前总行数：71（有效行，不计空行、以 # 开头的行和代码围栏行，代码正文计入）
+> 当前总行数：72（有效行，不计空行、以 # 开头的行和代码围栏行，代码正文计入）
+
+[**VScodeConfigs 官网**](https://jobskits.github.io/VScodeConfigs/) · [本地打开官网](./.官网/index.html)
 
 这里集中维护 [**Visual Studio Code**](https://code.visualstudio.com) 相关配置，方便新系统、新项目或脚本注入时复用。
 
